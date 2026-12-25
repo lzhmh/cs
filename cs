@@ -9,7 +9,7 @@
   "lives":[ {"name":"UH📺G","type":0,"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt","epg":"https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/tvlogo/main/{name}.png"},
   {"name":"UH📺R","type":0,"url":"https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt","epg":"https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://raw.githubusercontent.com/lzhmh/tvlogo/main/{name}.png"},
   {"name":"UH📺J", "type":0,"url":"https://cdn.jsdelivr.net/gh/lzhmh/uniwb@main/uni.txt","epg": "https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://cdn.jsdelivr.net/gh/lzhmh/tvlogo@main/{name}.png"}],
-"sites":[{"key":"csp_DouDou","name":"豆瓣UHV53","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
+"sites":[{"key":"csp_DouDou","name":"豆瓣测试","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
 //--------以上复制-------20261220---------------------
 { "key": "商店", "name": "商店", "type": 3, "api": "csp_Market", "searchable": 0, "changeable": 0, "ext":"https://fastly.jsdelivr.net/gh/gaotianliuyun/gao@master/json/market.json" }
 { "key": "泥巴", "name": "泥巴", "type": 3, "api": "csp_NiNi", "searchable": 1, "changeable": 1 }
