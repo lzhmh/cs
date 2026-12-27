@@ -7,7 +7,7 @@
 "wallpaper":"https://tv.nxog.top/m//t/",
 "logo":"https://tv.nxog.top/m//LOGO2.gif",
 
-"spider":"https://raw.githubusercontent.com/lzhmh/jsjar/main/hi230.jar",
+"spider":"https://raw.githubusercontent.com/lzhmh/jsjar/main/hi284.jar",
 //---------------以下复制---------2uni--github-----------
   "lives":[ {"name":"UH📺G","type":0,"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt","epg":"https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/tvlogo/main/{name}.png"},
   {"name":"UH📺R","type":0,"url":"https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt","epg":"https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://raw.githubusercontent.com/lzhmh/tvlogo/main/{name}.png"},
@@ -77,7 +77,7 @@
 {"key": "农民","name": "👶┃旺旺┃影视","type": 3,"api": "csp_NongMin","searchable": 1,"quickSearch": 1,"filterable": 1},
 {"key": "瓜子影视","name": "🌻┃瓜子┃影视","type": 3,"api": "csp_Guazi","searchable": 1,"quickSearch": 0,"changeable": 1},
 {"key":"天天","name":"天天┃秒播","type":3,"api":"csp_TTian","searchable":1,"quickSearch":1,"filterable":1,"ext": "7lj763gg0939791h1l3888jig44gi291li"},
-{"key": "柠檬","name": "🍋‍🟩┃柠檬┃秒播","type": 3,"api": "csp_Nmvod","playerType": 2,"ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"},
+{"key": "柠檬","name": "🍋‍🟩┃柠檬┃秒播","type": 3,"api": "csp_Nmys","playerType": 2,"ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"},//csp_Nmvod
 {"key":"yc","name":"🦊┃磁力┃4KHDR","type":3,"playerType":1,"api":"csp_Hdhive","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://pan.shangui.cc/f/p5RUL/tk.php"},
 		 
 {"key":"ffBBB","name":"🌐Bilibili","type":3,"api":"csp_Bili","searchable":0,"quickSearch":0,"filterable":1,"ext":"https://raw.githubusercontent.com/c120487/00/main/ext/00bili1028.json"},
