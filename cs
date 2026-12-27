@@ -1,12 +1,18 @@
+﻿//以下内容均引自网上,供个人使用！若有侵权和问题,请联系QQ:3036641846//备用爬虫程序
+//"spider":"https://out.zxglife.top/down.php/7c7281a78781bd352dfe9ca3e3293999.jar",
+//"spider": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1706264384526/fan.txt;md5;5543dae038ce2248e7759e9cbca295b9",
+//"spider":"https://gitee.com/hnkfmh/jsjar/raw/master/天微.jar",
+//数据接口说明：{"key":"key_〔资源名称〕","name":"『资源名称","type":0,"api":"csp_〔jar内文件名称〕","searchable":1,"quickSearch":1,"filterable":0,"jar":"〔jar文件地址〕","ext":"〔txt json文件地址〕","playUrl":"〔播放解析地址〕","categories":["〔自定义官源资源列表〕","〔自定义官源资源列表〕"] },
 {"warningText": "网上收集免费使用，请勿付费购买",
 "wallpaper":"https://tv.nxog.top/m//t/",
 "logo":"https://tv.nxog.top/m//LOGO2.gif",
+
 "spider":"https://raw.githubusercontent.com/lzhmh/jsjar/main/天微.jar",
 //---------------以下复制---------2uni--github-----------
   "lives":[ {"name":"UH📺G","type":0,"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt","epg":"https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/tvlogo/main/{name}.png"},
   {"name":"UH📺R","type":0,"url":"https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt","epg":"https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://raw.githubusercontent.com/lzhmh/tvlogo/main/{name}.png"},
   {"name":"UH📺J", "type":0,"url":"https://cdn.jsdelivr.net/gh/lzhmh/uniwb@main/uni.txt","epg": "https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://cdn.jsdelivr.net/gh/lzhmh/tvlogo@main/{name}.png"}],
-"sites":[{"key":"csp_DouDou","name":"豆瓣cs","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
+"sites":[{"key":"csp_DouDou","name":"豆瓣UHV54","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
 //--------以上复制-------20261220---------------------
 
  {"key":"lf_js_lf_live","name":"电视直播","type":3,"api":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.js","style":{"type":"oval"},"searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"ext":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.txt"},
@@ -140,9 +146,9 @@
 
 {"key":"剧迷","name":"🎃剧迷┃磁力","type":3,"api":"csp_MeijuMi","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"电影","name":"🎃Mp4┃磁力","type":3,"api":"csp_Mp4Mov","searchable":1,"quickSearch":1,"filterable":1},
-///---------------可打开但空-------end
+
 //---------------------------
-{"key":"csp_Live2Vod_1","name":"💕电视直播","type":3,"api":"csp_Live2Vod","searchable":0,"ext":"问道华影$https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/pd/main/30mob.php"}],
+{"key":"csp_Live2Vod_1","name":"💕电视直播","type":3,"api":"csp_Live2Vod","searchable":0,"ext":"问道华影$https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/pd/main/30mob.php","jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/candymuj.jar"}],
 //-----------------------key end----------
 "parses": [
        {"name":"解析聚合","type":3,"url":"Demo"},
@@ -485,6 +491,9 @@
        {"name":"闲鱼嗅探","type":0,"url":"https://jx.xyflv.com/?url=","ext": {"flag": ["qq","腾讯","qiyi","iqiyi","爱奇艺","奇艺","youku","yk","优酷","mgtv","imgo","芒果"]}}],
 
 //===========解析完成==================================,
+
+//"flags": ["youku","qq","QQ","iqiyi","qiyi","imgo","xueren","m1905","qiyi","letv","sohu","tudou","pptv","PPTV","dbm3u8","mgtv","wasu","bilibili","le","duoduozy","renrenmi","xigua","优酷","西瓜","乐视","芒果","腾讯","爱奇艺","奇艺","ltnb","rx","SLYS4k","BYGA","BYGB","luanzi","dxzy",,"QEYSS","aliyun","AliS","122","chuangying","CL4K","xfyun","wuduzy","wasu","bilibili","renrenmi","xmm","xigua","m1905","funshion","哔哩哔哩","哔哩","西瓜视频","腾讯视频","奇艺视频","优酷视频","芒果视频","乐视视频","FY","fy","FeiYun","feiyun","飞云"],
+
 "flags": ["youku","qq","iqiyi","imgo","xueren","m1905","qiyi","letv","sohu","tudou","pptv","dbm3u8","mgtv","wasu","bilibili","le","duoduozy","renrenmi","xigua","优酷","西瓜","乐视","芒果","腾讯","爱奇艺","奇艺","ltnb","rx","CL4K","xfyun","wuduzy","哔哩哔哩","哔哩"],
 
 "doh":[{"name":"Google","url":"https://dns.google/dns-query","ips":["8.8.4.4","8.8.8.8"]},
