@@ -6,9 +6,9 @@
 {"warningText": "网上收集免费使用，请勿付费购买",
 	"wallpaper":"https://tv.nxog.top/m//t/",
 		"logo":"https://tv.nxog.top/m//LOGO2.gif",
-			"spider":"https://raw.githubusercontent.com/lzhmh/jsjar/main/hi284_live.jar;md5;4ead77c26cd9a59f039b19708414cfc4",
+			"spider": "shturl.cc/xnJO3BI8eDeESkfPs8GzCKqQGh7rFUzQApIzdivyo2tMYGPRAD4Wj4SCPHGOVmhMYYTq8dlNC9SOgDw2uqRf0jW6wbbjRIzd8mf9YEsmWms",
  //---------------以下复制---------2uni--github-----------
- "lives":[  {"name":"B探针","type":3,"url":"https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt"} ],
+ "lives":[  {"name":"B探针","type":3,"api":"csp_Live","url":"https://raw.githubusercontent.com/lzhmh/cs/main/live.enc"} ],
  "sites":[
 	 {"key":"csp_DouDou","name":"测试125","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
 	 //--------以上复制-------20261228---------------------
