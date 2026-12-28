@@ -8,7 +8,8 @@
 		"logo":"https://tv.nxog.top/m//LOGO2.gif",
 			"spider":"https://raw.githubusercontent.com/lzhmh/jsjar/main/hi284_live.jar;md5;4ead77c26cd9a59f039b19708414cfc4",
  //---------------以下复制---------2uni--github-----------
- "lives":[{"name":"🔒加密","type":3,"api":"csp_Live",
+ "lives":[{"name":"A明文","type":0,"url":"https://shturl.cc/w/https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt"},
+		  {"name":"🔒加密","type":3,"api":"csp_Live",
    "ext":"https://shturl.cc/w/https://raw.githubusercontent.com/lzhmh/cs/main/live.enc|https://cdn.jsdelivr.net/gh/lzhmh/cs@main/live.enc|https://gh-proxy.com/https://raw.githubusercontent.com/lzhmh/cs/main/live.enc",
    "epg":"https://epg.112114.xyz/?ch={name}&date={date}"}		 ],
  "sites":[
