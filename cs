@@ -9,7 +9,7 @@
 
 "spider":"https://raw.githubusercontent.com/lzhmh/jsjar/main/hi284_live.jar",
 //---------------以下复制---------2uni--github-----------
-  "lives":[ {"group": "RH", "name": "R源", "type": 3,"api": "csp_LiveAes", "ext": "https://raw.githubusercontent.com/lzhmh/jsjar/main/live.enc", "playerType": 1}],
+  "lives":[ {"group": "RH", "name": "R源", "type": 3,"api": "csp_LiveAes", "ext": "https://raw.githubusercontent.com/lzhmh/cs/main/live.enc", "playerType": 1}],
 "sites":[{"key":"csp_DouDou","name":"测试3","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
 //--------以上复制-------20261220---------------------
 
