@@ -6,11 +6,11 @@
 {"warningText": "网上收集免费使用，请勿付费购买",
 	"wallpaper":"https://tv.nxog.top/m//t/",
 		"logo":"https://tv.nxog.top/m//LOGO2.gif",
-			"spider":"https://raw.githubusercontent.com/lzhmh/jsjar/main/hi284_live.jar",
+			"spider":"https://raw.githubusercontent.com/lzhmh/jsjar/main/hi284_live.jar;md5;4ead77c26cd9a59f039b19708414cfc4",
  //---------------以下复制---------2uni--github-----------
- "lives":[{"name":"🔒加密","type":3,"api":"csp_LiveAes","ext":"https://raw.githubusercontent.com/lzhmh/cs/main/live.enc","epg":"https://epi.112114.xyz/?ch={name}&date={date}","logo":"https://raw.githubusercontent.com/lzhmh/tvlogo/main/{name}.png"}],
+ "lives":[{"name":"🔒加密","type":3,"api":"csp_Live","ext":"https://raw.githubusercontent.com/lzhmh/cs/main/live.enc","epg":"https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://raw.githubusercontent.com/lzhmh/tvlogo/main/{name}.png"}],
  "sites":[
-	 {"key":"csp_DouDou","name":"测试25","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
+	 {"key":"csp_DouDou","name":"测试125","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
 	 //--------以上复制-------20261228---------------------
 	 {"key":"lf_js_lf_live","name":"电视直播","type":3,"api":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.js","style":{"type":"oval"},"searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"ext":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.txt"},
 	 {"key": "csp_LocalFile","name": "💻本地视频","type": 3,"api": "csp_LocalFile","searchable": 0,"quickSearch": 0,"filterable": 0,"type_flag": 0},
