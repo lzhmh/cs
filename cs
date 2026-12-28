@@ -12,12 +12,13 @@
 		  {"name":"UH📺R","type":0,"url":"https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt","epg":"https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://raw.githubusercontent.com/lzhmh/tvlogo/main/{name}.png"},
 		  {"name":"UH📺J", "type":0,"url":"https://cdn.jsdelivr.net/gh/lzhmh/uniwb@main/uni.txt","epg": "https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://cdn.jsdelivr.net/gh/lzhmh/tvlogo@main/{name}.png"}],
  "sites":[
-	 {"key":"csp_DouDou","name":"测试15","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
+	 {"key":"csp_DouDou","name":"测试225","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
 	 //--------以上复制-------20261228---------------------
 	 {"key":"lf_js_lf_live","name":"电视直播","type":3,"api":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.js","style":{"type":"oval"},"searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"ext":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.txt"},
 	 {"key": "csp_LocalFile","name": "💻本地视频","type": 3,"api": "csp_LocalFile","searchable": 0,"quickSearch": 0,"filterable": 0,"type_flag": 0},
 	 {"key": "Aid","name": "🚑急救┃教学","type": 3,"api": "csp_FirstAid","searchable": 0,"quickSearch": 0,"changeable": 0,"style": {"type": "rect","ratio": 3.8}},
 	 // {"key": "APP应用","name": "华影应用","type": 3,"api": "csp_Market","searchable": 0,"changeable": 0,"ext": "https://raw.githubusercontent.com/lzhmh/jsjar/main/app.json"},
+	 {"key":"csp_QQ","name":"云视","type":3,"api":"csp_QQ","searchable":1,"quickSearch":1,"filterable":1},
 	 {"key":"csp_Kunyu77","name":"🐞77影视","type":3,"api":"csp_Kunyu77","searchable":1,"quickSearch":1,"filterable":1},
 	 {"key":"非凡","name":"🥇非凡","type":1,"api":"https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/","searchable":1,"quickSearch":1,"filterable":0,"playerType":2},
 	 {"key":"360","name":"🥇360","type":1,"api":"https://360zy.com/api.php/provide/vod/from/360m3u8/","searchable":1,"quickSearch":1,"filterable":0,"playerType":2},
