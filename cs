@@ -11,7 +11,7 @@
  //---------------以下复制---------2uni--github-----------
  "lives":[{"name":"UH📺","type":0,"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt|https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt|https://cdn.jsdelivr.net/gh/lzhmh/uniwb@main/uni.txt","epg": "https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://cdn.jsdelivr.net/gh/lzhmh/tvlogo@main/{name}.png"} ],
  "sites":[
-	 {"key":"csp_DouDou","name":"测试5","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
+	 {"key":"csp_DouDou","name":"测试15","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
 	 //--------以上复制-------20261228--------------type:0是json采集接口、1是CMS（xml/json）直连、3是走 jar 的csp_XXX-------------
 	 {"key":"lf_js_lf_live","name":"电视直播","type":3,"api":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.js","style":{"type":"oval"},"searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"ext":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.txt"},
 	 {"key": "csp_LocalFile","name": "💻本地视频","type": 3,"api": "csp_LocalFile","searchable": 0,"quickSearch": 0,"filterable": 0,"type_flag": 0},
