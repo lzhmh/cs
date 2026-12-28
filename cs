@@ -3,6 +3,7 @@
 //"spider": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1706264384526/fan.txt;md5;5543dae038ce2248e7759e9cbca295b9",
 //"spider":"https://gitee.com/hnkfmh/jsjar/raw/master/天微.jar",
 //数据接口说明：{"key":"key_〔资源名称〕","name":"『资源名称","type":0,"api":"csp_〔jar内文件名称〕","searchable":1,"quickSearch":1,"filterable":0,"jar":"〔jar文件地址〕","ext":"〔txt json文件地址〕","playUrl":"〔播放解析地址〕","categories":["〔自定义官源资源列表〕","〔自定义官源资源列表〕"] },
+//type:0*普通直播源：分组,#genre#或 m3u/m3u8，壳自己下载、自己解析,1:同 0，但走 `urls`（多地址聚合）/ 部分壳里表示 json 形态的直播源，各壳支持度不一致,3:不读 `url`，改调 jar 里liveContent()，ext当参数 / 地址传进去
 {"warningText": "网上收集免费使用，请勿付费购买",
 	"wallpaper":"https://tv.nxog.top/m//t/",
 		"logo":"https://tv.nxog.top/m//LOGO2.gif",
@@ -10,7 +11,7 @@
  //---------------以下复制---------2uni--github-----------
  "lives":[  {"name":"B探针","type":3,"api":"csp_Live","url":"https://raw.githubusercontent.com/lzhmh/cs/main/live.enc"} ],
  "sites":[
-	 {"key":"csp_DouDou","name":"测试125","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
+	 {"key":"csp_DouDou","name":"测试5","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
 	 //--------以上复制-------20261228---------------------
 	 {"key":"lf_js_lf_live","name":"电视直播","type":3,"api":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.js","style":{"type":"oval"},"searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"ext":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.txt"},
 	 {"key": "csp_LocalFile","name": "💻本地视频","type": 3,"api": "csp_LocalFile","searchable": 0,"quickSearch": 0,"filterable": 0,"type_flag": 0},
