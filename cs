@@ -9,8 +9,7 @@
 			"spider":"https://raw.githubusercontent.com/lzhmh/jsjar/main/hi284_live.jar;md5;4ead77c26cd9a59f039b19708414cfc4",
  //---------------以下复制---------2uni--github-----------
  "lives":[{"name":"A明文","type":0,"url":"https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt"},
-		  {"name":"c明文","type":0,"url":"https://shturl.cc/w/https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt"},
-  {"name":"B探针","type":3,"url":"https://shturl.cc/w/https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt"} ],
+  {"name":"B探针","type":3,"url":"https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt"} ],
  "sites":[
 	 {"key":"csp_DouDou","name":"测试125","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
 	 //--------以上复制-------20261228---------------------
