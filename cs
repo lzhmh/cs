@@ -6,7 +6,7 @@
 {"warningText": "网上收集免费使用，请勿付费购买",
 	"wallpaper":"https://tv.nxog.top/m//t/",
 		"logo":"https://tv.nxog.top/m//LOGO2.gif",
-			"spider": "https://shturl.cc/w/https://raw.githubusercontent.com/lzhmh/jsjar/main/hi284_live.jar;md5;424d55e609883576283ffe475226dff9",
+			"spider": "https://raw.githubusercontent.com/lzhmh/jsjar/main/hi284_live.jar;md5;424d55e609883576283ffe475226dff9",
  //---------------以下复制---------2uni--github-----------
  "lives":[  {"name":"B探针","type":3,"api":"csp_Live","url":"https://raw.githubusercontent.com/lzhmh/cs/main/live.enc"} ],
  "sites":[
