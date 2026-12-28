@@ -7,22 +7,32 @@
 "wallpaper":"https://tv.nxog.top/m//t/",
 "logo":"https://tv.nxog.top/m//LOGO2.gif",
 
-"spider":"https://raw.githubusercontent.com/lzhmh/jsjar/main/hi284_live.jar",
+"spider":"https://raw.githubusercontent.com/lzhmh/jsjar/main/hi284.jar",
 //---------------以下复制---------2uni--github-----------
-  "lives":[ {"group": "RH", "name": "R源", "type": 3,"api": "csp_LiveAes", "ext": "https://raw.githubusercontent.com/lzhmh/cs/main/live.enc", "playerType": 1}],
+  "lives":[ {"name":"UH📺G","type":0,"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt","epg":"https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/tvlogo/main/{name}.png"},
+  {"name":"UH📺R","type":0,"url":"https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt","epg":"https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://raw.githubusercontent.com/lzhmh/tvlogo/main/{name}.png"},
+  {"name":"UH📺J", "type":0,"url":"https://cdn.jsdelivr.net/gh/lzhmh/uniwb@main/uni.txt","epg": "https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://cdn.jsdelivr.net/gh/lzhmh/tvlogo@main/{name}.png"}],
 "sites":[{"key":"csp_DouDou","name":"测试3","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
 //--------以上复制-------20261220---------------------
 
+		 
  {"key":"lf_js_lf_live","name":"电视直播","type":3,"api":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.js","style":{"type":"oval"},"searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"ext":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.txt"},
  {"key": "csp_LocalFile","name": "💻本地视频","type": 3,"api": "csp_LocalFile","searchable": 0,"quickSearch": 0,"filterable": 0,"type_flag": 0},
  {"key": "Aid","name": "🚑急救┃教学","type": 3,"api": "csp_FirstAid","searchable": 0,"quickSearch": 0,"changeable": 0,"style": {"type": "rect","ratio": 3.8}},
-{"key":"csp_Guazi","name":"❌瓜子","type":3,"api":"csp_Guazi","searchable":1,"quickSearch":1,"filterable":1},	
-{"key":"csp_AppMr","name":"❌金牌","type":3,"api":"csp_AppMr","searchable":1,"quickSearch":1,"filterable":1},	
-{"key":"csp_AppMr","name":"❌影视仓","type":3,"api":"csp_AppMr","searchable":1,"quickSearch":1,"filterable":1},	
-{"key":"csp_AppMr","name":"❌影视仓","type":3,"api":"csp_AppMr","searchable":1,"quickSearch":1,"filterable":1},		 
-{"key":"csp_Wwys","name":"❌理想影视","type":3,"api":"csp_Wwys","searchable":1,"quickSearch":1,"filterable":1},
 // {"key": "APP应用","name": "华影应用","type": 3,"api": "csp_Market","searchable": 0,"changeable": 0,"ext": "https://raw.githubusercontent.com/lzhmh/jsjar/main/app.json"},
  
+{"key":"csp_Xdys","name":"❌小点","type":3,"api":"csp_Xdys","searchable":1,"quickSearch":1,"filterable":1},	
+{"key":"csp_Xydj","name":"❌星芽短剧","type":3,"api":"csp_Xydj","searchable":1,"quickSearch":1,"filterable":1},	
+{"key":"csp_qiao3","name":"❌时常","type":3,"api":"csp_qiao3","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"csp_NewCz","name":"❌厂长","type":3,"api":"csp_NewCz","searchable":1,"quickSearch":1,"filterable":1},	
+{"key":"csp_Qiji","name":"❌云云","type":3,"api":"csp_Qiji","searchable":1,"quickSearch":1,"filterable":1},	
+{"key":"csp_Rebot","name":"❌热播","type":3,"api":"csp_Rebot","searchable":1,"quickSearch":1,"filterable":1},	
+{"key":"csp_Slys","name":"❌雷电","type":3,"api":"csp_Slys","searchable":1,"quickSearch":1,"filterable":1},	
+{"key":"csp_Guazi","name":"❌瓜子","type":3,"api":"csp_Guazi","searchable":1,"quickSearch":1,"filterable":1},	
+{"key":"csp_Jinpai","name":"❌金牌","type":3,"api":"csp_Jinpai","searchable":1,"quickSearch":1,"filterable":1},		
+{"key":"csp_Juqq","name":"❌剧圈","type":3,"api":"csp_Juqq","searchable":1,"quickSearch":1,"filterable":1},		 
+{"key":"csp_Muye","name":"❌木叶影视","type":3,"api":"csp_Muye","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"csp_AppYsV2","name":"❌影仓","type":3,"api":"csp_AppYsV2","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"csp_Dygang","name":"❌电影港","type":3,"api":"csp_Dygang","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"csp_Getapp","name":"❌鲸鱼","type":3,"api":"csp_Getapp","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"csp_XYQHikerAL","name":"❌开心┃玩偶","type":3,"api":"csp_XYQHikerAL","searchable":1,"quickSearch":1,"filterable":1},
@@ -80,7 +90,7 @@
 {"key":"e173267b0d7e1f1a1189c22c3bb7b556","name":"🌈淘片","type":0,"api":"https://taopianapi.com/cjapi/mc10/vod/xml.html"},
 		 
 {"key":"天天","name":"天天┃秒播","type":3,"api":"csp_TTian","searchable":1,"quickSearch":1,"filterable":1,"ext": "7lj763gg0939791h1l3888jig44gi291li"},
-{"key": "柠檬","name": "🍋‍🟩┃柠檬┃秒播","type": 3,"api": "csp_Nmys","playerType": 2,"ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"},//csp_Nmvod
+{"key": "柠檬","name": "🍋‍🟩┃柠檬┃秒播","type": 3,"api": "csp_Nmvod","playerType": 2,"ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"},
 {"key":"yc","name":"🦊┃磁力┃4KHDR","type":3,"playerType":1,"api":"csp_Hdhive","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://pan.shangui.cc/f/p5RUL/tk.php"},
 {"key":"U酷","name":"🥇U酷","type":1,"api":"https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/","searchable":1,"quickSearch":1,"filterable":0,"playerType":2},
 {"key":"速播","name":"🥇速播","type":1,"api":"https://subocj.com/api.php/provide/vod/from/subm3u8/","searchable":1,"quickSearch":1,"filterable":0,"playerType":2},
@@ -125,7 +135,6 @@
 {"key": "API_如意","name": "❌如意影视｜追剧","type": 1,"api": "https://cj.rycjapi.com/api.php/provide/vod","ext": "","searchable": 1,"quickSearch": 1,"filterable": 1,"categories": ["动作片","灾难片","爱情片","科幻片","战争片","喜剧片","恐怖片","预告片","剧情片","记录片","动画电影","电影解说","国产剧","欧美剧","香港剧","韩国剧","台湾剧","日本剧","海外剧","泰国剧","短剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","足球","篮球","网球","斯诺克","国产动漫","日韩动漫","欧美动漫","港台动漫","海外动漫"]},
 {"key":"dr_百忙无果","name":"❌无果","type":3,"api":"https://raw.githubusercontent.com/lzhmh/jsjar/main/drpy2.min.js","ext":"https://raw.githubusercontent.com/lzhmh/jsjar/main/百忙无果.js"},		 
 {"key":"dr_360影视","name":"❌360影视","type":3,"api":"https://raw.githubusercontent.com/lzhmh/jsjar/main/drpy2.min.js","searchable":2,"quickSearch":0,"filterable":0,"ext":"https://raw.githubusercontent.com/lzhmh/jsjar/main/360影视.js"},
- {"key":"农民影视","name":"❌农民｜影视","type":3,"api":"csp_Nmys","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"剧迷","name":"❌剧迷┃磁力","type":3,"api":"csp_MeijuMi","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"电影","name":"❌Mp4┃磁力","type":3,"api":"csp_Mp4Mov","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"百度","name":"❌百度","type":1,"api":"https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8/","searchable":1,"quickSearch":1,"filterable":0,"playerType":2},
