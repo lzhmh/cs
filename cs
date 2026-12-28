@@ -7,7 +7,7 @@
 "wallpaper":"https://tv.nxog.top/m//t/",
 "logo":"https://tv.nxog.top/m//LOGO2.gif",
 
-"spider":"https://raw.githubusercontent.com/lzhmh/jsjar/main/天微.jar",
+"spider":"https://raw.githubusercontent.com/lzhmh/jsjar/main/hi206.jar",
 //---------------以下复制---------2uni--github-----------
   "lives":[ {"name":"UH📺G","type":0,"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt","epg":"https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/tvlogo/main/{name}.png"},
   {"name":"UH📺R","type":0,"url":"https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt","epg":"https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://raw.githubusercontent.com/lzhmh/tvlogo/main/{name}.png"},
@@ -63,8 +63,7 @@
 {"key":"drpy_js_腾云驾雾","name":"🐌腾云驾雾[js]","type":3,"api":"https://gh-proxy.com/https://raw.githubusercontent.com/hjdhnx/dr_py/main/libs/drpy2.min.js","ext":"https://gh-proxy.com/https://raw.githubusercontent.com/hjdhnx/dr_py/main/js/腾云驾雾.js"},
 {"key":"drpy_js_百忙无果","name":"🐌百忙无果[js]","type":3,"api":"https://gh-proxy.com/https://raw.githubusercontent.com/hjdhnx/dr_py/main/libs/drpy2.min.js","ext":"https://gh-proxy.com/https://raw.githubusercontent.com/hjdhnx/dr_py/main/js/百忙无果.js"},
 {"key":"9d8b0f25e739dc88f3a9aa3ccd54b1a5","name":"🌈淘片","type":1,"api":"https://taopianapi.com/cjapi/mc/vod/json.html"},
-{"key":"e173267b0d7e1f1a1189c22c3bb7b556","name":"🌈淘片","type":0,"api":"https://taopianapi.com/cjapi/mc10/vod/xml.html"},
-		 
+{"key":"e173267b0d7e1f1a1189c22c3bb7b556","name":"🌈淘片","type":0,"api":"https://taopianapi.com/cjapi/mc10/vod/xml.html"},		 
 {"key":"yc","name":"🦊┃磁力┃4KHDR","type":3,"playerType":1,"api":"csp_Hdhive","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://pan.shangui.cc/f/p5RUL/tk.php"},
 {"key":"U酷","name":"🥇U酷","type":1,"api":"https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/","searchable":1,"quickSearch":1,"filterable":0,"playerType":2},
 {"key":"速播","name":"🥇速播","type":1,"api":"https://subocj.com/api.php/provide/vod/from/subm3u8/","searchable":1,"quickSearch":1,"filterable":0,"playerType":2},
@@ -79,7 +78,6 @@
 {"key":"瓜子影视1","name":"💡瓜子｜影视","type":3,"api":"csp_Gz360","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"1905","name":"💡1905｜影视","type":3,"api":"csp_Web1905","searchable":1,"quickSearch":0,"filterable":0},
 {"key":"贱贱","name":"💡贱贱┃p2p","type":3,"searchable":1,"quickSearch":1,"changeable":1,"playerType":"1","api":"https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js","ext":"https://gitlab.com/fantaiying/ext/-/raw/main/jp.js"},
-----end		 
 
 {"key":"csp_Live2Vod_1","name":"💕电视直播","type":3,"api":"csp_Live2Vod","searchable":0,"ext":"问道华影$https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/pd/main/30mob.php"}],
 //-----------------------key end----------
