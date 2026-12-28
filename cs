@@ -7,12 +7,12 @@
 {"warningText": "网上收集免费使用，请勿付费购买",
 	"wallpaper":"https://tv.nxog.top/m//t/",
 		"logo":"https://tv.nxog.top/m//LOGO2.gif",
-			"spider": "https://raw.githubusercontent.com/lzhmh/jsjar/main/hi284_live.jar;md5;424d55e609883576283ffe475226dff9",
+			"spider": "https://raw.githubusercontent.com/lzhmh/jsjar/main/hi284.jar;md5;4674eeca265781f010fdf9a090706650",
  //---------------以下复制---------2uni--github-----------
- "lives":[  {"name":"B探针","type":3,"api":"csp_Live","url":"https://raw.githubusercontent.com/lzhmh/cs/main/live.enc"} ],
+ "lives":[{"name":"UH📺","type":0,"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt|https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt|https://cdn.jsdelivr.net/gh/lzhmh/uniwb@main/uni.txt","epg": "https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://cdn.jsdelivr.net/gh/lzhmh/tvlogo@main/{name}.png"} ],
  "sites":[
 	 {"key":"csp_DouDou","name":"测试5","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
-	 //--------以上复制-------20261228---------------------
+	 //--------以上复制-------20261228--------------type:0是json采集接口、1是CMS（xml/json）直连、3是走 jar 的csp_XXX-------------
 	 {"key":"lf_js_lf_live","name":"电视直播","type":3,"api":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.js","style":{"type":"oval"},"searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"ext":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.txt"},
 	 {"key": "csp_LocalFile","name": "💻本地视频","type": 3,"api": "csp_LocalFile","searchable": 0,"quickSearch": 0,"filterable": 0,"type_flag": 0},
 	 {"key": "Aid","name": "🚑急救┃教学","type": 3,"api": "csp_FirstAid","searchable": 0,"quickSearch": 0,"changeable": 0,"style": {"type": "rect","ratio": 3.8}},
