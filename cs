@@ -7,7 +7,7 @@
 {"warningText": "网上收集免费使用，请勿付费购买",
 	"wallpaper":"https://tv.nxog.top/m//t/",
 		"logo":"https://tv.nxog.top/m//LOGO2.gif",
-			"spider": "https://raw.githubusercontent.com/lzhmh/jsjar/main/hi284.jar;md5;4674eeca265781f010fdf9a090706650",
+			"spider": "shturl.cc/ym3DtwZ4ekRywccGwJaLwEOe6CfqdS4dzy1XUfyGy09jB0sr904zl5OGjqE6bqKx49oswtsdMijanC8kaRno4hRwzehGDV6xlSBjbmNnr7hJgDur",
  //---------------以下复制---------2uni--github-----------
  "lives":[{"name":"UH📺","type":0,"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt|https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt|https://cdn.jsdelivr.net/gh/lzhmh/uniwb@main/uni.txt","epg": "https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://cdn.jsdelivr.net/gh/lzhmh/tvlogo@main/{name}.png"} ],
  "sites":[
